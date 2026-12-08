@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyramids-eo
-  version: "0.12.1"
+  version: "0.12.2"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyramids_eo-${{ version }}.tar.gz
-  sha256: 861d5973f3c501fc0b42712437228d29fe413cd06cd788b9d9bd82ce5f386a0f
+  sha256: 6f77e6fc384879ec5a51f61631ed5808c2cc171fd8c78ad2744994476254b2bf
 
 build:
   number: 0
@@ -25,8 +25,8 @@ requirements:
     - setuptools >=80.0.0
     - wheel
   run:
-    - python >=${{ python_min }}
-    - pyramids >=0.77.0
+    - python >=3.11.5
+    - pyramids >=0.80.0
     - numpy >=2.0.0
     - pyyaml >=6.0
     - gdal >=3.10.0,<4
