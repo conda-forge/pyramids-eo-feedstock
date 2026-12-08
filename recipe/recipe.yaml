@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyramids-eo
-  version: "0.9.0"
+  version: "0.12.1"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyramids_eo-${{ version }}.tar.gz
-  sha256: d67483f4c176da6fdbaeac83371bbb11aec908aff5169386b28651ee7e00b617
+  sha256: 861d5973f3c501fc0b42712437228d29fe413cd06cd788b9d9bd82ce5f386a0f
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - wheel
   run:
     - python >=${{ python_min }}
-    - pyramids >=0.64.0
+    - pyramids >=0.77.0
     - numpy >=2.0.0
     - pyyaml >=6.0
     - gdal >=3.10.0,<4
@@ -37,6 +37,7 @@ tests:
       imports:
         - pyramids_eo
         - pyramids_eo.composites
+        - pyramids_eo.drivers
         - pyramids_eo.earthengine
         - pyramids_eo.enhance
         - pyramids_eo.resample
