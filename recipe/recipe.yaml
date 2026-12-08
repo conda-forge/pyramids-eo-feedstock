@@ -26,7 +26,7 @@ requirements:
     - wheel
   run:
     - python >=${{ python_min }}
-    - pyramids >=0.64.0
+    - pyramids >=0.77.0
     - numpy >=2.0.0
     - pyyaml >=6.0
     - gdal >=3.10.0,<4
@@ -37,6 +37,7 @@ tests:
       imports:
         - pyramids_eo
         - pyramids_eo.composites
+        - pyramids_eo.drivers
         - pyramids_eo.earthengine
         - pyramids_eo.enhance
         - pyramids_eo.resample
