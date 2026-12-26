@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyramids-eo
-  version: "0.12.5"
+  version: "0.12.6"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyramids_eo-${{ version }}.tar.gz
-  sha256: 4215d88b211dab546a14b407a4bd441796fed61a43fa3cfb121f7d69ee39da5d
+  sha256: 77b0471e68c1035671f5d3bd97e7679b0f33b6835d5db18541a8a8c56207a11d
 
 build:
   number: 0
